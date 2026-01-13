@@ -1,0 +1,8 @@
+// .gitignore for the project
+node_modules/
+/.env
+/.venv
+/dist
+/build
+*.pyc
+__pycache__/
